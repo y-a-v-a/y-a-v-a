@@ -2,29 +2,29 @@
 <title>vincent@y-a-v-a: 112 repos, 23 languages, 4,028 contributions</title>
 <rect x="0.5" y="0.5" width="839" height="519" rx="10" fill="#0d1117" stroke="#30363d"/>
 <rect x="21.5" y="21.5" width="301" height="301" fill="#010409"/>
-<rect x="26.5" y="26.5" width="127.8" height="122.9" fill="#e34c26"><title>HTML: 51 repos</title></rect>
-<rect x="26.5" y="154.4" width="127.8" height="163.1" fill="#f1e05a"><title>JavaScript: 67 repos</title></rect>
-<rect x="159.3" y="26.5" width="25.6" height="27.7" fill="#a91e50"><title>EJS: 3 repos</title></rect>
-<rect x="189.9" y="26.5" width="15.4" height="27.7" fill="#8f14e9"><title>Metal: 2 repos</title></rect>
-<rect x="159.3" y="59.2" width="46" height="27.7" fill="#3572a5"><title>Python: 5 repos</title></rect>
-<rect x="210.3" y="26.5" width="25.6" height="60.3" fill="#9dc3ff"><title>ANTLR: 6 repos</title></rect>
-<rect x="240.9" y="26.5" width="15.4" height="11.3" fill="#2f2530" stroke="#8b949e" stroke-width="1"><title>Brainfuck: 1 repo</title></rect>
-<rect x="240.9" y="42.8" width="15.4" height="11.3" fill="#0096d8"><title>Processing: 1 repo</title></rect>
-<rect x="261.3" y="26.5" width="15.4" height="11.3" fill="#878787"><title>Hack: 1 repo</title></rect>
-<rect x="261.3" y="42.8" width="15.4" height="11.3" fill="#a86454"><title>Pug: 1 repo</title></rect>
-<rect x="240.9" y="59.2" width="15.4" height="27.7" fill="#101f1f" stroke="#8b949e" stroke-width="1"><title>AppleScript: 2 repos</title></rect>
-<rect x="261.3" y="59.2" width="15.4" height="11.3" fill="#555555"><title>C: 1 repo</title></rect>
-<rect x="261.3" y="75.5" width="15.4" height="11.3" fill="#0298c3"><title>Perl: 1 repo</title></rect>
-<rect x="281.7" y="26.5" width="15.4" height="27.7" fill="#427819"><title>Makefile: 2 repos</title></rect>
-<rect x="302.1" y="26.5" width="15.4" height="27.7" fill="#b07219"><title>Java: 2 repos</title></rect>
-<rect x="281.7" y="59.2" width="15.4" height="27.7" fill="#f34b7d"><title>C++: 2 repos</title></rect>
-<rect x="302.1" y="59.2" width="15.4" height="27.7" fill="#dea584"><title>Rust: 2 repos</title></rect>
-<rect x="159.3" y="91.8" width="66" height="51.3" fill="#384d54"><title>Dockerfile: 12 repos</title></rect>
-<rect x="159.3" y="148.2" width="66" height="32.6" fill="#3178c6"><title>TypeScript: 8 repos</title></rect>
-<rect x="230.3" y="91.8" width="87.2" height="38.3" fill="#f05138"><title>Swift: 12 repos</title></rect>
-<rect x="230.3" y="135.2" width="87.2" height="45.6" fill="#4f5d95"><title>PHP: 14 repos</title></rect>
-<rect x="159.3" y="185.7" width="75.4" height="131.8" fill="#663399"><title>CSS: 33 repos</title></rect>
-<rect x="239.7" y="185.7" width="77.8" height="131.8" fill="#89e051"><title>Shell: 34 repos</title></rect>
+<rect x="26.5" y="26.5" width="63.4" height="160.5" fill="#89e051"><title>Shell: 34 repos</title></rect>
+<rect x="94.9" y="26.5" width="97.6" height="160.5" fill="#e34c26"><title>HTML: 51 repos</title></rect>
+<rect x="26.5" y="192" width="166.1" height="125.5" fill="#f1e05a"><title>JavaScript: 67 repos</title></rect>
+<rect x="197.6" y="26.5" width="38.7" height="40.7" fill="#9dc3ff"><title>ANTLR: 6 repos</title></rect>
+<rect x="197.6" y="72.2" width="38.7" height="56" fill="#3178c6"><title>TypeScript: 8 repos</title></rect>
+<rect x="241.3" y="26.5" width="17.3" height="24.8" fill="#8f14e9"><title>Metal: 2 repos</title></rect>
+<rect x="263.6" y="26.5" width="28.5" height="24.8" fill="#a91e50"><title>EJS: 3 repos</title></rect>
+<rect x="241.3" y="56.3" width="13.6" height="30.8" fill="#b07219"><title>Java: 2 repos</title></rect>
+<rect x="259.9" y="56.3" width="13.6" height="30.8" fill="#dea584"><title>Rust: 2 repos</title></rect>
+<rect x="278.5" y="56.3" width="13.6" height="30.8" fill="#f34b7d"><title>C++: 2 repos</title></rect>
+<rect x="297.1" y="26.5" width="20.4" height="60.6" fill="#3572a5"><title>Python: 5 repos</title></rect>
+<rect x="241.3" y="92.1" width="27.5" height="15.5" fill="#427819"><title>Makefile: 2 repos</title></rect>
+<rect x="241.3" y="112.7" width="27.5" height="15.5" fill="#101f1f" stroke="#8b949e" stroke-width="1"><title>AppleScript: 2 repos</title></rect>
+<rect x="273.8" y="92.1" width="11.2" height="15.5" fill="#0298c3"><title>Perl: 1 repo</title></rect>
+<rect x="273.8" y="112.7" width="11.2" height="15.5" fill="#555555"><title>C: 1 repo</title></rect>
+<rect x="290" y="92.1" width="11.2" height="15.5" fill="#a86454"><title>Pug: 1 repo</title></rect>
+<rect x="306.3" y="92.1" width="11.2" height="15.5" fill="#878787"><title>Hack: 1 repo</title></rect>
+<rect x="290" y="112.7" width="11.2" height="15.5" fill="#0096d8"><title>Processing: 1 repo</title></rect>
+<rect x="306.3" y="112.7" width="11.2" height="15.5" fill="#2f2530" stroke="#8b949e" stroke-width="1"><title>Brainfuck: 1 repo</title></rect>
+<rect x="197.6" y="133.2" width="57.5" height="59" fill="#f05138"><title>Swift: 12 repos</title></rect>
+<rect x="260" y="133.2" width="57.5" height="59" fill="#384d54"><title>Dockerfile: 12 repos</title></rect>
+<rect x="197.6" y="197.2" width="82.7" height="120.3" fill="#663399"><title>CSS: 33 repos</title></rect>
+<rect x="285.3" y="197.2" width="32.2" height="120.3" fill="#4f5d95"><title>PHP: 14 repos</title></rect>
 <rect x="24" y="340" width="11" height="11" fill="#f1e05a"/>
 <text x="42" y="350" fill="#c9d1d9">JavaScript</text>
 <text x="160" y="350" fill="#8b949e" text-anchor="end">67</text>
@@ -63,7 +63,7 @@
 <text x="312" y="450" fill="#8b949e" text-anchor="end">2</text>
 <text x="24" y="474" fill="#8b949e" font-size="12px">+11 more · repos per language</text>
 <text x="356" y="40" xml:space="preserve"><tspan fill="#58a6ff">vincent@y-a-v-a </tspan><tspan fill="#484f58">──────────────────────────────────────────</tspan></text>
-<text x="356" y="82" xml:space="preserve"><tspan fill="#ffa657">Uptime: </tspan><tspan fill="#484f58">............ </tspan><tspan fill="#c9d1d9">16 years, 3 months, 13 days on GitHub</tspan></text>
+<text x="356" y="82" xml:space="preserve"><tspan fill="#ffa657">Uptime: </tspan><tspan fill="#484f58">............ </tspan><tspan fill="#c9d1d9">16 years, 3 months, 14 days on GitHub</tspan></text>
 <text x="356" y="103" xml:space="preserve"><tspan fill="#ffa657">Kernel: </tspan><tspan fill="#484f58">................. </tspan><tspan fill="#c9d1d9">visual artist, coding since 2005</tspan></text>
 <text x="356" y="124" xml:space="preserve"><tspan fill="#ffa657">Shell: </tspan><tspan fill="#484f58">............................ </tspan><tspan fill="#c9d1d9">Claude Code, Codex, Pi</tspan></text>
 <text x="356" y="145" xml:space="preserve"><tspan fill="#ffa657">Role: </tspan><tspan fill="#484f58">........................ </tspan><tspan fill="#c9d1d9">Claude Community Ambassador</tspan></text>
@@ -73,7 +73,7 @@
 <text x="356" y="250" xml:space="preserve"><tspan fill="#ffa657">Contributions: </tspan><tspan fill="#484f58">......... </tspan><tspan fill="#c9d1d9">4,028</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Followers: </tspan><tspan fill="#484f58">........... </tspan><tspan fill="#c9d1d9">58</tspan></text>
 <text x="356" y="271" xml:space="preserve"><tspan fill="#ffa657">Pull requests: </tspan><tspan fill="#484f58">........... </tspan><tspan fill="#c9d1d9">239</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Languages: </tspan><tspan fill="#484f58">........... </tspan><tspan fill="#c9d1d9">23</tspan></text>
 <text x="356" y="292" xml:space="preserve"><tspan fill="#ffa657">New repos 2026: </tspan><tspan fill="#484f58">........... </tspan><tspan fill="#c9d1d9">41</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Streak: </tspan><tspan fill="#484f58">... </tspan><tspan fill="#c9d1d9">9d {best 44d}</tspan></text>
-<text x="356" y="313" xml:space="preserve"><tspan fill="#ffa657">Recently pushed: </tspan><tspan fill="#484f58">..... </tspan><tspan fill="#c9d1d9">nightfall, claude-code-meetup, vana</tspan></text>
+<text x="356" y="313" xml:space="preserve"><tspan fill="#ffa657">Recently pushed: </tspan><tspan fill="#484f58">..... </tspan><tspan fill="#c9d1d9">claude-code-meetup, nightfall, vana</tspan></text>
 <text x="356" y="355" xml:space="preserve"><tspan fill="#58a6ff">─ Contributions per year </tspan><tspan fill="#484f58">─────────────────────────────────</tspan></text>
 <line x1="356" y1="478" x2="808.4" y2="478" stroke="#30363d"/>
 <rect x="361.1" y="477.3" width="16.5" height="0.7" fill="#26a641" rx="1.5"><title>2010: 15 contributions</title></rect>
